@@ -285,10 +285,10 @@
   }}
 >
   <Sheet.Content
-    class="w-[min(min(1080px, 92vw),calc(100vw-3rem))]"
+    class="w-[min(1080px,92vw,calc(100vw-3rem))]"
     aria-labelledby="changes-title"
   >
-    <Sheet.Body>
+    <Sheet.Body class="flex flex-col overflow-hidden p-0">
       <!-- svelte-ignore a11y_no_static_element_interactions -->
       <div class="content" onkeydown={(e) => e.key === "Escape" && e.preventDefault()}>
         <header class="head">
