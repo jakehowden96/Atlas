@@ -285,7 +285,7 @@
   }}
 >
   <Sheet.Content
-    class="w-[min(1080px,92vw,calc(100vw-3rem))]"
+    class="w-max max-w-[calc(100vw-3rem)] min-w-[min(560px,calc(100vw-3rem))]"
     aria-labelledby="changes-title"
   >
     <Sheet.Body class="flex flex-col overflow-hidden p-0">
@@ -486,8 +486,9 @@
     min-width: 0;
   }
 
+  /* flex-basis auto, not 0, so the sheet's max-content width sees the longest diff line. */
   .stream {
-    flex: 1;
+    flex: 1 1 auto;
     min-width: 0;
     overflow-x: hidden;
     overflow-y: auto;

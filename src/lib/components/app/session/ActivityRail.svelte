@@ -100,7 +100,7 @@
     width: 300px;
     overflow: hidden;
     border-left: 1px solid var(--border);
-    background: var(--background);
+    background: var(--card);
     animation: atlasSlideIn 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
     transition: width var(--dur-slow) var(--ease-out);
   }
